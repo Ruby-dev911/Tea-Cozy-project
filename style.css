@@ -1,0 +1,201 @@
+/*header styles*/
+.top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 9px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid seashell;
+}
+
+#logo {
+    height: 50px;
+    width: 200px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding-top: 5px;
+}
+
+li {
+    font-size:22px;
+    margin-left: 0px;
+    margin-right: 10px;
+    text-decoration: underline;
+}
+
+nav a {
+    display: inline;
+    font-family: Helvetica;
+    font-size: 18px;
+    color: seashell;
+    text-decoration: none;
+}
+
+/*body styles*/ 
+
+body {
+    background-color: black;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+#mission {
+    display: block;
+    min-height: 700px;
+    min-width: 1200px;
+    align-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.overlay {
+    position: absolute;
+    top: 500px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: black;
+    min-width: 1200px;
+}
+
+/*tea of the month section*/
+
+.container {
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    padding-bottom: 60px;
+}
+
+.container img {
+    height: 200px;
+    width: 300px;
+    padding-bottom: 10px;
+    margin-left:5px;
+    margin-right:5px;
+}
+
+.container div {
+    text-align: center;
+    font-family: Helvetica;
+    font-size: 17px;
+    color: seashell;
+    padding-bottom: 15px;
+}
+
+h2{
+    font-family: Helvetica;
+    color: seashell;
+}
+
+h4 {
+    font-family: Helvetica;
+    color: seashell;
+}
+
+#steeping {
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+#month {
+    text-align: center;
+}
+
+/*locations*/
+
+#locations3 {
+    font-display: auto;
+    text-align: center;
+    font-family: Helvetica;
+    color: seashell;
+    top: 1740px;
+    position: absolute;
+}
+
+.anchor {
+    background-image: url(https://content.codecademy.com/courses/freelance-1/unit-4/img-locations-background.jpg?_gl=1*v5vakd*_gcl_au*NTgyMTY0MzgyLjE3NjQwMTc4NTguMTQ3OTAzMDAxMS4xNzY0MDE3ODc1LjE3NjQwMTc4Nzk.*_ga*NTk0NDM1ODQ4Ni4xNzY0MDE3ODU2*_ga_3LRZM6TM9L*czE3NjQwMTc4NTkkbzEkZzEkdDE3NjQwMTc4OTYkajIzJGwwJGgw);
+    min-width: 1200px;
+    min-height: 500px;
+    background-position: center;
+}
+
+.locations {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay2 {
+    display:flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: space-between;
+    opacity: 1.0;
+    text-align: center;
+    padding-top: 60px;
+    color: seashell;
+    position: absolute;
+}
+
+.overlay2 div {
+    font-family: Helvetica;
+    font-size: 17px;
+    line-height: 2.9;
+    width: 300px;
+    height: 255px;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.address1 {
+    font-style: normal;
+    background-color: black;
+}
+.address2 {
+    font-style: normal;
+    background-color: black;
+}
+.address3 {
+    font-style: normal;
+    background-color: black;
+}
+
+/*footer*/
+
+.footer {
+    text-align: center;
+    font-family: Helvetica;
+    color: seashell;
+    height: 200px;
+}
+
+.footer h5 {
+    padding-bottom: 15px;
+    font-family: Helvetica;
+    font-weight: bold;
+}
+
+.footer div {
+    font-family: Helvetica;
+    padding-bottom: 30px;
+    font-weight: bold;
+}
+
+.footer p {
+    text-align: left;
+    margin-left: 20px;
+    padding-bottom: 15px;
+    font-family: Helvetica;
+    font-weight: bold;  
+}
